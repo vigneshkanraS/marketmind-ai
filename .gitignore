@@ -1,0 +1,33 @@
+
+notepad .gitignore
+```
+
+Make sure it has this line:
+```
+backend/.env
+```
+
+Not just `.env` — because your env is nested inside backend folder.
+
+Also I can see `generated_videos` folder and `wrap_82ef6af9TEMP_MPY...` file — add these too:
+```
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+backend/.env
+
+# Node
+node_modules/
+build/
+.env.local
+
+# System
+.DS_Store
+Thumbs.db
+
+# Generated files
+backend/generated_videos/
+*.mp4
+*.mp3
